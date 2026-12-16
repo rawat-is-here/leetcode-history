@@ -2,29 +2,21 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
         vector<int> res;
-        for(int i = 0;i<nums.size();i++)
+        map<int, int> hasher;
+        for (int i = 0; i < nums.size(); i++) {
+            hasher[nums[i]] = i;
+        }
+        //map is ready
+        for (int i = 0; i<nums.size();i++)
         {
-            for(int j = 0;j<nums.size();j++)
+            if(hasher.find(target-nums[i]) != hasher.end() && i!=hasher[target-nums[i]])
             {
-                if(nums[i] + nums[j] == target && i!=j)
-                {
-                res.push_back(i);
-                res.push_back(j);
-                return res;
-                }
-
-
+            res.push_back(i);
+            res.push_back(hasher[target-nums[i]]);
+            return res;
             }
         }
-        return res;
-    }
-    
-};
-       
-
-
-
-
-
         
-    
+    return res;
+    }
+};
