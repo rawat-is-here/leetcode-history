@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
         vector<int> res;
-        map<int, int> hasher;
+        unordered_map<int, int> hasher;
         for (int i = 0; i < nums.size(); i++) {
             hasher[nums[i]] = i;
         }
