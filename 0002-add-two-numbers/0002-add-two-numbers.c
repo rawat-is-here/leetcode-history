@@ -31,7 +31,7 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
 
         if (head == NULL) {
             head = newNode;
-            temp = newNode;
+            temp = head;
         } else {
 
             temp->next = newNode;
