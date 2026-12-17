@@ -9,7 +9,8 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
     int carry = 0;
     int sum = 0;
     struct ListNode* head = NULL;
-    struct ListNode* tail = NULL;
+    struct ListNode* temp = head;
+    // struct ListNode* tail = NULL;
     while (l1 != NULL || l2 != NULL || carry != 0) {
         sum = carry;
         if (l1 != NULL) {
@@ -30,10 +31,11 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
 
         if (head == NULL) {
             head = newNode;
-            tail = newNode;
+            temp = newNode;
         } else {
-            tail->next = newNode;
-            tail = newNode;
+
+            temp->next = newNode;
+            temp = temp->next;
         }
     }
     return head;
