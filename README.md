@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/rawat-is-here/leetcode-history/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/rawat-is-here/leetcode-history/tree/main/0007-reverse-integer/) | Medium |
 | [0067-add-binary](https://github.com/rawat-is-here/leetcode-history/tree/main/0067-add-binary/) | Easy |
 | [0268-missing-number](https://github.com/rawat-is-here/leetcode-history/tree/master/0268-missing-number) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/rawat-is-here/leetcode-history/tree/main/0002-add-two-numbers/) | Medium |
 | [0486-predict-the-winner](https://github.com/rawat-is-here/leetcode-history/tree/main/0486-predict-the-winner/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/rawat-is-here/leetcode-history/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Game Theory
@@ -327,4 +329,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/rawat-is-here/leetcode-history/tree/main/0877-stone-game/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/rawat-is-here/leetcode-history/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
