@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/rawat-is-here/leetcode-history/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/rawat-is-here/leetcode-history/tree/main/0007-reverse-integer/) | Medium |
+| [0009-palindrome-number](https://github.com/rawat-is-here/leetcode-history/tree/main/0009-palindrome-number/) | Easy |
 | [0067-add-binary](https://github.com/rawat-is-here/leetcode-history/tree/main/0067-add-binary/) | Easy |
 | [0268-missing-number](https://github.com/rawat-is-here/leetcode-history/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/rawat-is-here/leetcode-history/tree/main/0486-predict-the-winner/) | Medium |
