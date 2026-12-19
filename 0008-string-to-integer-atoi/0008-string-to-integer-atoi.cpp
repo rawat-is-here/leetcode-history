@@ -49,7 +49,7 @@ public:
         good[i] = good[i]-'0';
 
         
-         if(num > INT_MAX/10 || (num == INT_MAX/10 && good[i] > INT_MAX%10))
+         if(num > INT_MAX/10 || (num == INT_MAX/10 && good[i] > 7))
         {
             if(isneg == 1)
             return INT_MIN;
