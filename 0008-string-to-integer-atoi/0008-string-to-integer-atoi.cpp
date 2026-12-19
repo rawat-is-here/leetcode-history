@@ -9,14 +9,12 @@ public:
 
         for(int i = 0; i < s.size(); i++)
         {
-            // Skip leading spaces
             if(s[i] == ' ' && entered == 0 && signfound == 0)
             {
                 s[i] = 'a';
                 continue;
             }
 
-            // Handle negative sign
             if(s[i] == '-' && signfound == 0 && entered == 0)
             {
                 isneg = 1;
@@ -25,7 +23,6 @@ public:
                 continue;
             }
 
-            // Handle positive sign
             if(s[i] == '+' && signfound == 0 && entered == 0)
             {
                 isneg = 0;
@@ -34,47 +31,39 @@ public:
                 continue;
             }
 
-            // Invalid or repeated sign
             if(s[i] == '-' || s[i] == '+')
                 break;
 
-            // Extract digits
             if(s[i] >= '0' && s[i] <= '9')
             {
                 good += s[i];
                 entered = 1;
             }
+
             else
                 break;
         }
+        int num = 0;
+       for(int i = 0;i<good.size();i++)
+       {
+        good[i] = good[i]-'0';
 
-        // Convert extracted string into number
-        long long num = 0;
-
-        long long limit = INT_MAX;
-
-        if(isneg == 1)
-            limit = (long long)INT_MAX + 1;
-
-        for(int i = 0; i < good.size(); i++)
+        
+         if(num > INT_MAX/10 || (num == INT_MAX/10 && good[i] > INT_MAX%10))
         {
-            int digit = good[i] - '0';
+            if(isneg == 1)
+            return INT_MIN;
+            else
+            return INT_MAX;
 
-            // Check overflow BEFORE multiplication
-            if(num > (limit - digit) / 10)
-            {
-                if(isneg == 1)
-                    return INT_MIN;
-                else
-                    return INT_MAX;
-            }
-
-            num = num * 10 + digit;
         }
-
-        if(isneg == 1)
-            return (int)(-num);
+   
         else
-            return (int)num;
+        num = num*10+good[i];
+       }
+       if(isneg == 1)
+       return -num;
+       else
+       return num;
     }
 };
